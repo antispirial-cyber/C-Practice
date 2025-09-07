@@ -1,5 +1,4 @@
-# Week 1 - C Basics, Linux
-
+# Week 1 - C Basics
 This folder contains my practice codes from Week 1 of my B.E. CSE preparation plan.
 
 ## Topics Covered
